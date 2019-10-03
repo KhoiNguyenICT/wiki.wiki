@@ -6,7 +6,7 @@ ES được xây dựng dựa trên engine Apache Lucence và hiện là search 
 
 Stack của ES còn bao gồm một hệ phân tích log và thu thập dữ liệu là Logstash, cùng một anh chuyên visualize dữ liệu tên là Kibana. Thông thường để thử nghiệm nên cài ES cùng Kibana vì anh này có dev tool dùng để explore REST API rất tiện.
 
-![Kibana Console](introduction/kibana-console.png)
+![Kibana Console](https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blte8e6e8ae0bbf3bbf/5d0aa840616162aa5a8583fe/illustrated-screenshot-hero-kibana.png)
 
 ## Terminology
 
