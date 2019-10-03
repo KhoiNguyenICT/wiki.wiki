@@ -1,4 +1,4 @@
-###journalist-api.service.spec.ts
+journalist-api.service.spec.ts
 ```sh
 import { MockBackend } from '@angular/http/testing'
 import { RouterTestingModule } from '@angular/router/testing'
