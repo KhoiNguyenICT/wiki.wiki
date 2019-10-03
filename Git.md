@@ -1,1 +1,1 @@
-GIT
+[Git branching model](git-branching-model.html)
