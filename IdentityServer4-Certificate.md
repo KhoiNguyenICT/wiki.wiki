@@ -1,10 +1,3 @@
----
-title: "[Recipe] Load certificate from file"
-description: "Add certificate from file"
-layout: post
-tags: recipe IdentityServer4 claim
----
-
 Tạo file certificate.
 
 ```shell
