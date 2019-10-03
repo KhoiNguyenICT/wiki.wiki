@@ -1,19 +1,5 @@
 ## **PressReleaseController.cs**
 ```sh
-using System;
-using AutoMapper;
-using Bizwire.Api.ViewModels;
-using Bizwire.Service.Dto;
-using Bizwire.Service.Interfaces;
-using Microsoft.AspNetCore.Mvc;
-using System.Collections.Generic;
-using System.Threading.Tasks;
-using Bizwire.Api.Mappers;
-using Cell.Core.Enums;
-using Bizwire.Common.Constants;
-using Microsoft.AspNetCore.Authorization;
-using System.Linq;
-
 namespace Bizwire.Api.Controllers
 {
     public class PressReleaseController : CellController
@@ -197,32 +183,9 @@ namespace Bizwire.Api.Controllers
         }
     }
 }
+```
 ## **PressReleaseControllerTest.cs**
 ```sh
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Security.Claims;
-using System.Text;
-using System.Threading.Tasks;
-using AutoMapper;
-using Bizwire.Api.Controllers;
-using Bizwire.Api.Mappers;
-using Bizwire.Api.ViewModels;
-using Bizwire.Service.Dto;
-using Bizwire.Service.Interfaces;
-using Bizwire.Tests.Utils;
-using Cell.Core.Constants;
-using Cell.Core.Enums;
-using FluentAssertions;
-using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
-using Moq;
-using Xunit;
-using CellClaims = Bizwire.Common.Constants.CellClaims;
-using AspNet.Security.OpenIdConnect.Primitives;
-using Bizwire.Common.Constants;
-
 namespace Bizwire.Tests.ApiTests
 {
     public class PressReleaseControllerTest : IClassFixture<BizwireFixtures>
