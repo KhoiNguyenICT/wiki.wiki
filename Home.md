@@ -4,7 +4,7 @@
 
 ## Elastic Search
 
-- [Tổng quan về elastic search](introduction.html)
+- [Tổng quan về elastic search](https://github.com/KhoiNguyenICT/khoinguyenict.github.io/wiki/Elasticsearch---Introduction)
 - Elastic API (in progress)
 - Mapping và Analyzer (in progress)
 - Full text search (in progress)
