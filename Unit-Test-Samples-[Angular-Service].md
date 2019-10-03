@@ -1,4 +1,5 @@
 ## **session.service.spec.ts**
+```sh
 import { TestBed, inject } from '@angular/core/testing'
 
 import { SessionService } from './session.service'
@@ -48,7 +49,9 @@ describe('SessionService', () => {
     expect(storage.set).toHaveBeenCalledWith('Newsroom', {})
   }))
 })
+```
 ## **session.service.ts**
+```sh
 import {
   Injectable
 } from '@angular/core'
@@ -109,3 +112,4 @@ export class SessionService {
   }
 
 }
+```
