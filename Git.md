@@ -16,7 +16,7 @@ Thống nhất sử dụng các branches như sau, với tác dụng như mô t�
 * Feature branch là branch dành cho việc phát triển code cho cách tính năng / nhiệm vụ riêng biệt.
 * Branch cần được base từ Develop và merge lại vào Develop (tất cả các pull request để merge thẳng từ feature vào master sẽ bị reject).
 * Branch này sẽ không được tự động build và test, tuy nhiên developer khi pull request thì hệ thống sẽ build → nếu failed thì developer cần có nghĩa vụ phải fixed trước khi merge vào develop branch.
-* Cách đặt tên branch feature sẽ mặc định là: feature/ten_tinh_nang , feature/ten_nhiem_vu
+* Cách đặt tên branch feature sẽ mặc định là: feature/ten_tinh_nang , feature/ten_nhiem_vu, feature/idnhiemvu/ten_tinh_nang
 
 ### release
 * Branch release là branch có thời gian tồn tại ngắn, được tách ra từ nhánh develop và để chuẩn bị cho việc release (ví dụ: thay version number).
