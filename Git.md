@@ -7,7 +7,7 @@ Thống nhất sử dụng các branches như sau, với tác dụng như mô t�
 * Branch sẽ được tự động build và test qua hệ thống Travis-CI → nếu build và test failed thì developers cần có trách nhiệm khắc phục càng sớm càng tốt.
 * Code trên branch master sẽ được release lên các server sit, uat, production qua cách đánh Tag tương ứng.
 
-### develop
+### develop nhánh dev sẽ thay đổi theo từng hoàn cảnh của dự án
 * Đây là branch cho công việc phát triển code → code tại đây sẽ là xuất phát điểm cho tất cả các branch phát triển feature.
 * Code trên branch develop cũng sẽ được tự động build và test.
 * Các developers cũng nên hạn chế code trực tiếp trên branch develop nếu không cần thiết
